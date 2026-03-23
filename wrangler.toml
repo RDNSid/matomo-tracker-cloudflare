@@ -13,4 +13,4 @@ routes = [
 [vars]
 MATOMO_URL = "https://rsedatanews.matomo.cloud"
 MATOMO_SITE_ID = "1"
-LOG_LEVEL = "debug"
+LOG_LEVEL = "warn"
