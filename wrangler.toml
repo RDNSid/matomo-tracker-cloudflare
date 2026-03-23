@@ -1,19 +1,14 @@
-name = "matomo-tracker-worker"
-main = "dist/index.js"
-compatibility_date = "2024-12-08"
-compatibility_flags = ["nodejs_compat"]
+name = "matomo-tracker-cloudflare"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
 
-[build]
-command = "npm run build"
+workers_dev = false       # désactive l'URL .workers.dev publique
+preview_urls = false      # désactive les Preview URLs
 
-[dev]
-port = 8787
-local_protocol = "https"
+routes = [
+  { pattern = "rsedatanews.fr/*", zone_name = "rsedatanews.fr" }
+]
 
 [vars]
-MATOMO_URL = "https://analytics.example.com"
+MATOMO_URL = "https://rsedatanews.matomo.cloud"
 MATOMO_SITE_ID = "1"
-MATOMO_TIMEOUT_MS = "5000"
-LOG_LEVEL = "warn"
-USER_AGENT_ALLOWLIST_REGEX = ""
-DOCUMENT_REGEX = ""
