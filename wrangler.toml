@@ -6,7 +6,7 @@ workers_dev = false       # désactive l'URL .workers.dev publique
 preview_urls = false      # désactive les Preview URLs
 
 routes = [
-  { pattern = "rsedatanews.fr/*", zone_name = "rsedatanews.fr" }
+  { pattern = "rsedatanews.net/*", zone_name = "rsedatanews.net" }
 ]
 
 [vars]
